@@ -1,0 +1,94 @@
+project-folder/
+├── index.html
+├── assets/
+│   ├── style.css
+│   ├── script.js
+│   └── images/
+│       └── logo.png
+└── README.md
+
+<!-- index.html -->
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BAROKAH KONVEKSI</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header>
+    <h1>BAROKAH KONVEKSI</h1>
+    <p>Pakaian kualitas rapi — Harga terjangkau di bawah Rp 20.000</p>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="assets/images/logo.png" alt="Logo Barokah Konveksi" class="hero-img" />
+      <h2>Kaos Polos - Jahit Rapi</h2>
+      <p>Rp 19.900</p>
+      <button onclick="openOrder()">Pesan Sekarang</button>
+      <button onclick="callUs()">Telepon</button>
+      <button onclick="chatWA()">WhatsApp</button>
+    </section>
+
+    <section id="about">
+      <h3>Tentang Kami</h3>
+      <p>Barokah Konveksi adalah usaha jahit profesional yang menawarkan harga murah dengan hasil berkualitas tinggi. Kami berlokasi di Jalan Cibaligo Timur RT 01 RW 29 No 110.</p>
+    </section>
+
+    <section id="gallery">
+      <h3>Galeri Produk</h3>
+      <div class="gallery-grid">
+        <img src="assets/images/logo.png" alt="Produk 1">
+        <img src="assets/images/logo.png" alt="Produk 2">
+        <img src="assets/images/logo.png" alt="Produk 3">
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3>Kontak Kami</h3>
+      <p>Telepon / WhatsApp: <strong>081222540579</strong></p>
+      <p>Alamat: Jalan Cibaligo Timur RT 01 RW 29 No 110</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Jalan+Cibaligo+Timur+RT+01+RW+29+No+110" target="_blank">Lihat di Peta</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> BAROKAH KONVEKSI. Semua hak dilindungi.</p>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
+
+/* assets/style.css */
+body {font-family: Arial, sans-serif;margin:0;padding:0;background:#f8fafc;color:#0f172a;}
+header {background:#0ea5a4;color:#fff;text-align:center;padding:20px;}
+.hero {text-align:center;padding:20px;}
+.hero-img {width:150px;border-radius:50%;}
+.gallery-grid {display:flex;justify-content:center;gap:10px;flex-wrap:wrap;}
+.gallery-grid img {width:150px;border-radius:8px;box-shadow:0 0 6px rgba(0,0,0,0.1);}
+footer {text-align:center;padding:20px;background:#eee;margin-top:20px;}
+
+/* assets/script.js */
+function openOrder(){alert('Form pemesanan akan muncul di versi selanjutnya.');}
+function callUs(){window.location.href='tel:081222540579';}
+function chatWA(){window.open('https://wa.me/6281222540579','_blank');}
+document.getElementById('year').textContent=new Date().getFullYear();
+
+/* README.md */
+# BAROKAH KONVEKSI
+Website konveksi dengan harga terjangkau di bawah Rp 20.000.
+
+## Struktur Folder
+```
+project-folder/
+├── index.html
+├── assets/
+│   ├── style.css
+│   ├── script.js
+│   └── images/
+│       └── logo.png
+└── README.md
+```
